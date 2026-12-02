@@ -1,63 +1,63 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a4\main.cpp">
+    <ClCompile Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a4\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\support\image.cpp">
+    <ClCompile Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\support\image.cpp">
       <Filter>Support</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a4\scene.frag">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a4\scene.frag">
       <Filter>Shaders</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a4\scene.vert">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a4\scene.vert">
       <Filter>Shaders</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\support\course.hpp">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\support\course.hpp">
       <Filter>Support</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a1\mesh.hpp">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a1\mesh.hpp">
       <Filter>Assignments\a1</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a2\objects.hpp">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a2\objects.hpp">
       <Filter>Assignments\a2</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a3\camera.hpp">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a3\camera.hpp">
       <Filter>Assignments\a3</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\student\a4\texture.hpp">
+    <ClInclude Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\student\a4\texture.hpp">
       <Filter>Assignments\a4</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\BCA-PC07\Desktop\GraphicsAssignments\GraphicsAssignments\CMakeLists.txt" />
+    <CustomBuild Include="C:\Users\dntjd\GraphicsAssign\graphics-assginments\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Assignments">
-      <UniqueIdentifier>{819E6FB6-4F2B-3FC2-92A5-B78FAE0B39FC}</UniqueIdentifier>
+      <UniqueIdentifier>{7DD90638-74E8-3195-884D-76CE3A07372A}</UniqueIdentifier>
     </Filter>
     <Filter Include="Assignments\a1">
-      <UniqueIdentifier>{8D0C00E1-0C83-38AC-ADCC-B5E271B24980}</UniqueIdentifier>
+      <UniqueIdentifier>{A310A758-ABC4-3234-8AE0-67EE30C06CF2}</UniqueIdentifier>
     </Filter>
     <Filter Include="Assignments\a2">
-      <UniqueIdentifier>{AD2BF82B-1408-3377-9831-DB10376B85AE}</UniqueIdentifier>
+      <UniqueIdentifier>{08F8ECC0-6B5F-3958-94BF-D11A92E37320}</UniqueIdentifier>
     </Filter>
     <Filter Include="Assignments\a3">
-      <UniqueIdentifier>{3264EC29-D083-3C0A-9507-12DC078E7326}</UniqueIdentifier>
+      <UniqueIdentifier>{551AA436-E8A2-3E21-AA98-325F637689EC}</UniqueIdentifier>
     </Filter>
     <Filter Include="Assignments\a4">
-      <UniqueIdentifier>{878F1942-6FCA-3A43-A394-4F28A5D75C60}</UniqueIdentifier>
+      <UniqueIdentifier>{19BB8FC9-949D-3B99-A1F4-A5F176F73E73}</UniqueIdentifier>
     </Filter>
     <Filter Include="Shaders">
-      <UniqueIdentifier>{0F461C68-F3A6-3544-BE2D-953F7986BDA4}</UniqueIdentifier>
+      <UniqueIdentifier>{7BDC5CD0-A85A-3EC4-9CA9-6C88243EC005}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{E23808C9-AD5E-320D-9EAA-CF725BBDD460}</UniqueIdentifier>
+      <UniqueIdentifier>{C00CA263-B3E2-3162-9DBF-2185C754E7EB}</UniqueIdentifier>
     </Filter>
     <Filter Include="Support">
-      <UniqueIdentifier>{E3C839F8-4703-3DDB-BBE2-8A03EA16A50C}</UniqueIdentifier>
+      <UniqueIdentifier>{E4CBFA5A-975F-3195-AE48-01499EEDFF5F}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>
