@@ -1,6 +1,0 @@
-C:/Users/dntjd/GraphicsAssign/graphics-assginments/build-student/CMakeFiles/a1.dir
-C:/Users/dntjd/GraphicsAssign/graphics-assginments/build-student/CMakeFiles/a2.dir
-C:/Users/dntjd/GraphicsAssign/graphics-assginments/build-student/CMakeFiles/a3.dir
-C:/Users/dntjd/GraphicsAssign/graphics-assginments/build-student/CMakeFiles/a4.dir
-C:/Users/dntjd/GraphicsAssign/graphics-assginments/build-student/CMakeFiles/ALL_BUILD.dir
-C:/Users/dntjd/GraphicsAssign/graphics-assginments/build-student/CMakeFiles/ZERO_CHECK.dir
