@@ -152,6 +152,7 @@ inline UvRect atlasRect(int tile, int columns, int rows, int width, int height)
     };
 
     return insetTile(uv, width, height);
+}
 
 struct Sprite
 {
