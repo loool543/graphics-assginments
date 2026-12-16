@@ -23,9 +23,6 @@ inline void createTexture(Texture& texture, const Image& image)
     // Hint: Use target=GL_TEXTURE_2D, internalformat=GL_RGB8, format=GL_RGB, and type=GL_UNSIGNED_BYTE. Set RGB row alignment with glPixelStorei(GL_UNPACK_ALIGNMENT, ...) and restore the previous state.
     // glCreateTextures / glTextureStorage2D / glTextureSubImage2D.
     // No mipmaps in this assignment; set a non-mipmap minification filter below.
-    texture.width = image.width;
-    texture.height = image.height;
-
     // Create texture
     glCreateTextures(GL_TEXTURE_2D, 1, &texture.id);
 
@@ -68,8 +65,6 @@ inline void textureSettings(const Texture& texture, bool linear, bool repeat)
     // TODO A4.2: set min/mag filters and S/T wrap with glTextureParameteri.
     // Hint: Set GL_TEXTURE_MIN_FILTER/MAG_FILTER to GL_NEAREST or GL_LINEAR, and GL_TEXTURE_WRAP_S/T to GL_REPEAT or GL_CLAMP_TO_EDGE.
     // F toggles filtering. V toggles wrapping on the separate checker texture.
-    if (!texture.id) return;
-
     const GLint filter = linear ? GL_LINEAR : GL_NEAREST;
     const GLint wrap = repeat ? GL_REPEAT : GL_CLAMP_TO_EDGE;
 
@@ -156,8 +151,7 @@ inline UvRect atlasRect(int tile, int columns, int rows, int width, int height)
         row * uv.scale.y
     };
 
-    return insetTile(uv, width, height); // Whole atlas until tile selection is implemented.
-}
+    return insetTile(uv, width, height);
 
 struct Sprite
 {
