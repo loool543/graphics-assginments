@@ -61,7 +61,6 @@ inline Mat3 modelMatrix(const Object& o, bool useSRT = false)
     else
 		return T * R * S;
 
-    return Mat3::identity();
 }
 
 inline std::vector<Object> makeObjects(const Mesh& mesh)
